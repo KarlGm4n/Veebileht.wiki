@@ -2,7 +2,7 @@
 Veebileht koosneb ühest pealehest ja kahest vahelehest. Vahelehtedeks on ostukorv ja sisse logimine/ registreerimine.
 
 ## Avaleht
-Avalehel on kolm alam peatükki: ==tutvustus, näited ja pood==
+Avalehel on kolm alam peatükki: **tutvustus, näited ja pood**
 
 ### Tutvustus
 Tutvustuse all on lühidalt millega ettevõte tegeleb
