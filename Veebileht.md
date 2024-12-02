@@ -8,7 +8,7 @@ Veebileht koosneb ühest pealehest ja kahest vahelehest. Vahelehtedeks on ostuko
 Avaleht käitub maandumislehena, mis haarab tähelepanu hero-sektsiooni, keriva kliendibaasi ning rabavate reklaamlausetega. Edasi suunab avaleht teistele vahelehtedele, sh. ostukorvi ja sisselogimise/registreerimise lehele.
 
 ## Ostukorv (Vastutab Robin Sander Pilt)
-Ostukorvi leht võimaldab kasutajatel hallata oma ostukorvi sisu. Kasutajad saavad eemaldada tooteid, klikkides prügikasti ikoonile iga toote kõrval. Samuti on võimalik muuta toote kestust kuudes, mis mõjutab lõpphinda. Leht arvutab automaatselt toodete kogusumma, lisab maksu ja kuvab lõppsumma. Kui ostukorv on tühi, kuvatakse vastav teade.
+Ostukorvi leht võimaldab kasutajatel hallata ostukorvi sisu. Kasutajad saavad eemaldada tooteid, klikkides prügikasti ikoonile iga toote kõrval. Samuti on võimalik muuta toote (tellimisteenuse) kestust kuudes, mis mõjutab lõpphinda. Leht arvutab automaatselt toodete kogusumma, lisab maksu ja kuvab lõppsumma. Kui ostukorv on tühi, kuvatakse vastav teade.
 
 ## Login/register (Vastutab Jasper Suursild)
 Sellel vahelehel on võimalik sisse logida või registreerida ennast uueks kasutajaks, et teha tellimusi. Login ja Registreeri akende vahel vahetamine toimub JavaScripti kasutades, mis tähendab et ei ole vaja kahte erinevat vahelehte. Login ja Registreeri aken on dünaamiline, ja suurus muutub vastavalt valikule.
