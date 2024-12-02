@@ -1,5 +1,5 @@
 # Lühitutvustus
-Veebileht tutvustab firma MemberNest produktiivsust tõstvaid teenuseid ja tööriistu.
+Veebileht tutvustab firma MemberNest produktiivsust tõstvaid teenuseid ja tööriistu. Pakutud on kõrgelt innovatiivseid teenuseid, näiteks NestFlix, mis pakub automatiseeritud alternatiivset kogemust Netflixi tarbimisele, kindlustades produktiivsuse kasvu. (Tegemist on fiktsionaalse firmaga, inspiratsiooni on võetud teenusepakkujalt Zapier).
 
 # Ülesehitus
 Veebileht koosneb ühest pealehest ja kahest vahelehest. Vahelehtedeks on ostukorv ja sisse logimine/registreerimine. Veebilehe päis, jalus ja peamised stiili elemendid on ühised kõigil vahelehtedel. Päises on nupp millega avaneb lehekülje keele valik. Igale lehele on nii inglise keelne kui eesti keelne vaste, mis on linkitud vastavas keeles teiste vahelehtedega.
