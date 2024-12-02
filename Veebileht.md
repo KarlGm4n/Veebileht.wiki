@@ -12,3 +12,6 @@ Ostukorvi leht võimaldab kasutajatel hallata oma ostukorvi sisu. Kasutajad saav
 
 ## Login/register
 Sellel vahelehel on võimalik sisse logida või registreerida ennast uueks kasutajaks, et teha tellimusi. Login ja Registreeri akende vahel vahetamine toimub JavaScripti kasutades, mis tähendab et ei ole vaja kahte erinevat vahelehte. Login ja Registreeri aken on dünaamiline, ja suurus muutub vastavalt valikule.
+
+***
+**Tiimiliikmed:** Robin Sander Pilt, Karl Gregor Urmet ja Jasper Suursild
