@@ -2,16 +2,7 @@
 Veebileht koosneb ühest pealehest ja kahest vahelehest. Vahelehtedeks on ostukorv ja sisse logimine/registreerimine. Veebilehe päis, jalus ja peamised stiili elemendid on ühised kõigil vahelehtedel. Päises on nupp millega avaneb lehekülje keele valik. Igale lehele on nii inglise keelne kui eesti keelne vaste, mis on linkitud vastavas keeles teiste vahelehtedega.
 
 ## Avaleht
-Avalehel on kolm alam peatükki: **tutvustus, näited ja pood**
-
-### Tutvustus
-Tutvustuse all on lühidalt millega ettevõte tegeleb
-
-### Näited
-Näidete all on erinevad subscriptionite näited
-
-### Pood
-Poes saad valida endale soovitavad subscriptionid
+Avaleht käitub maandumislehena, mis haarab tähelepanu hero-sektsiooni, keriva kliendibaasi ning rabavate reklaamlausetega. Edasi suunab avaleht teistele vahelehtedele, sh. ostukorvi ja sisselogimise/registreerimise lehele.
 
 ## Ostukorv
 Ostukorvis on võimalik vaadata üle oma valik, sisestada vajalikud andmed, ning tellimus edastada.
